@@ -1,2 +1,2 @@
 Books
-[1. Akka in Action, Second Edition](https://github.com/asinduvg/books/wiki/Akka-in-Action,-Second-Edition)
+- [Akka in Action, Second Edition](Home/akka-in-action-second-edition)
